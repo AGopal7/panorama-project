@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Outputs / generated artifacts
+results/
+problems/
+
+# Optional: keep raw dataset local (uncomment if files are large/private)
+# data/raw/
